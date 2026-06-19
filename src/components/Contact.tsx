@@ -26,7 +26,7 @@ const contactLinks = [
   { 
     icon: FaMapMarkerAlt, 
     label: 'Location', 
-    value: 'Latur, Maharashtra, India',
+    value: 'Maharashtra, India', // also removed latur in location value
     href: '#',
   },
 ];
