@@ -11,12 +11,12 @@ const contactLinks = [
     value: 'tawdemayureshwar@gmail.com',
     href: 'mailto:tawdemayureshwar@gmail.com',
   },
-  { 
-    icon: FaPhone, 
-    label: 'Phone', 
-    value: '+91-8010613691',
-    href: 'tel:+918010613691',
-  },
+  // { 
+  //   icon: FaPhone, 
+  //   label: 'Phone', 
+  //   value: '+91-8010613691',
+  //   href: 'tel:+918010613691',
+  // }, temporary hided phone number!
   { 
     icon: FaLinkedinIn, 
     label: 'LinkedIn', 
